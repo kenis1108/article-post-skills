@@ -75,9 +75,9 @@ article-post-skills/
 - 不为凑字数扩写，宁可短。
 - 平台特有的写法（Notion 的 markdown 子集、图片 block 形态）不进主流程，只进 references。
 
-## 另外两个
+## 同系列
 
-同一个系列：[video-post-skills](https://github.com/kenis1108/video-post-skills) —— 给已剪好的视频按画面写口播、配音、压轴字幕。
+[video-post-skills](https://github.com/kenis1108/video-post-skills) —— 给已剪好的视频按画面写口播、配音、压轴字幕。
 
 ## License
 
